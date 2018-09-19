@@ -14,7 +14,7 @@ Class Day & Time: Wed 08:30am-10:30am
 
 ## Overview of the gameplay
 * A player versus player strategy game. Setting up ships on the battlefield and figuring out where the ships of the other player is. 
-* Target Platform :
+* Target Platform : Windows OS 
 * Visual Style    : 
 * Audio Style     : 
 
