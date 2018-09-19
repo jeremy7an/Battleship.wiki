@@ -1,13 +1,13 @@
 ![swinlogo](https://user-images.githubusercontent.com/43190976/45724828-7b4a2c00-bbea-11e8-9577-d80969926385.jpg)
 
-## This is our team and the team members
+#### This is our team and the team members
 
-Team :3
+Team 3
 Class Day & Time: Wed 08:30am-10:30am
-Team Members:
-Jeremy Tan Zengxiang 101208038,
-Jeremy Toh Hong Hing 101213618,
-Alibek Maratov       100060512
+#Team Members:
+1. Jeremy Tan Zengxiang 101208038
+2. Jeremy Toh Hong Hing 101213618
+3. Alibek Maratov       100060512
 
 
 
