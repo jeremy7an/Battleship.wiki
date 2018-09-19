@@ -10,7 +10,11 @@ Class Day & Time: Wed 08:30am-10:30am
 3. Alibek Maratov       100060512
 
 ## Title Details
+**Creating a Battleship Game**
 
+## Overview of the gameplay
+* A player versus player strategy game. Setting up ships on the battlefield and figuring out where the ships of the other player is. 
+* 
 
 
 
