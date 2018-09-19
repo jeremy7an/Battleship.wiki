@@ -18,6 +18,11 @@ Class Day & Time: Wed 08:30am-10:30am
 * Visual Style    : 
 * Audio Style     : 
 
+## Game screens and flow
+* To be done
+
+## User Interface
+* To be done
 
 
 
