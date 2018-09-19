@@ -2,9 +2,12 @@
 
 ## This is our team and the team members
 
-Team 3
+Team :3
+Class Day & Time: Wed 08:30am-10:30am
 Team Members:
-Jeremy Tan Zengxiang 101208038
-Jeremy Toh Hong Hing 101213618
+Jeremy Tan Zengxiang 101208038,
+Jeremy Toh Hong Hing 101213618,
 Alibek Maratov       100060512
+
+
 
