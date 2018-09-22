@@ -26,16 +26,19 @@ Class Day & Time: Wed 08:30am-10:30am
 * After the cut scene, the main menu screen shows up with the options such as Tutorial, Play and Exit and some background music.
 
 (Images shown is just a sample main menu and not the actual product) 
+
 [[images/battleshipMainMenu.PNG]]
 * When selecting Tutorial, the players will go through the tutorial mode to understand the basic gameplay and controls. The players are able to quit tutorial mode at any given time by pressing escape.
 * When selecting Play, the first player will start the game by placing the battleships on the game board followed by the second player. Once done, the player will be directed to the gameplay screen and start the game.
 
 (Images shown is just a sample game board and not the actual product)
+
 [[images/battleshipGameBoard.PNG]]
 * During Gameplay, the players are able to quit the game at any given time by pressing escape. 
 * Once the game is over, players are given an option to play again. If they choose yes, they will proceed to a new game and start placing ships on the game board again. If no, they will be brought to the main menu.
 
 (Images show is just a sample and not the actual product)
+
 [[images/battleshipRematch.PNG]]
 
 
