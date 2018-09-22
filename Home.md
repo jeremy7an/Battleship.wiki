@@ -22,6 +22,9 @@ Class Day & Time: Wed 08:30am-10:30am
 [[images/battleshipScreenFlow.PNG]]
 
 ## User Interface
+*When the game start, it will go into the opening cut scene which would be something like the SwinGame SplashScreen as an example.
+*After the cut scene, the main menu screen shows up with the options such as Tutorial, Play and Exit and some background music.
+(Images shown is just a sample and not the actual product) 
 [[images/battleshipMainMenu.PNG]]
 
 
