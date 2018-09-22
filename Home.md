@@ -19,7 +19,7 @@ Class Day & Time: Wed 08:30am-10:30am
 * Audio Style     : 
 
 ## Game screens and flow
-* To be done
+[[images/battleshipScreenFlow.PNG]]
 
 ## User Interface
 * To be done
