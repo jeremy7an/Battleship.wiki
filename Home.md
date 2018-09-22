@@ -24,12 +24,14 @@ Class Day & Time: Wed 08:30am-10:30am
 ## User Interface
 * When the game start, it will go into the opening cut scene which would be something like the SwinGame SplashScreen as an example.
 * After the cut scene, the main menu screen shows up with the options such as Tutorial, Play and Exit and some background music.
+
 (Images shown is just a sample main menu and not the actual product) 
 [[images/battleshipMainMenu.PNG]]
 * When selecting Tutorial, the players will go through the tutorial mode to understand the basic gameplay and controls. The players are able to quit tutorial mode at any given time by pressing escape.
 *When selecting Play, the first player will start the game by placing the battleships on the gameboard followed by the second player. Once done, the player will be directed to the gameplay screen and start the game.
+
 (Images shown is just a sample game board and not the actual product)
-[[images/battleshipGameBoard]]
+[[images/battleshipGameBoard.PNG]]
 
 
 
