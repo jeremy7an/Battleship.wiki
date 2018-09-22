@@ -40,6 +40,7 @@ Class Day & Time: Wed 08:30am-10:30am
 (Images show is just a sample and not the actual product)
 
 [[images/battleshipRematch.PNG]]
-
+* Selecting the Credits in the main menu will play the credit scene. The credit scene can be exited at any time back to the main menu.
+* Selecting the Quit will close the program.
 
 
