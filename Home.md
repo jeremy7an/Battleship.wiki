@@ -22,7 +22,7 @@ Class Day & Time: Wed 08:30am-10:30am
 [[images/battleshipScreenFlow.PNG]]
 
 ## User Interface
-* To be done
+[[images/battleshipMainMenu.PNG]]
 
 
 
