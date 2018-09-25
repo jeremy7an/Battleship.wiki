@@ -42,3 +42,11 @@
 6. "Loss".
 7. "Ready button".
 
+# Assets
+1. Pictures.
+2. Sound effects.
+3. Mute button.
+4. Be able to pause the game.
+5. Timer.
+6. Animation.
+
