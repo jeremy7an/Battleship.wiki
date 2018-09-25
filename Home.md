@@ -16,7 +16,7 @@ Class Day & Time: Wed 08:30am-10:30am
 * A player versus player strategy game. Setting up ships on the battlefield and figuring out where the ships of the other player is. 
 * Target Platform : Windows OS 
 * Visual Style    : 
-* Audio Style     : 
+* Audio Style     : wav/mp3 sound effects
 
 ## Game screens and flow
 [[images/battleshipScreenFlow.PNG]]
