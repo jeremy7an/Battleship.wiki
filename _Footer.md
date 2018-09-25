@@ -29,7 +29,7 @@
 ## Rules
 1. The person can continue his turn until the shot will be missed.
 2. The ships must be aligned either vertically or horizontally,any other option is prohibited.
-3. It is not allowed to cheat by whispering the coordinates by a third party or sharing the screen with the opponent.
+3. It is not allowed to cheat by whispering the coordinates to a third party or sharing the screen with the opponent.
 4. The shots and the missed stars must be allocated accordingly, no cheating is allowed.
 5. The shot can not be repeated in the same place twice.
 
